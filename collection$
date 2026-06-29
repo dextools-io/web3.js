@@ -1,4 +1,4 @@
-Qwen3 collection$(document).ready(function() {
+      collection$(document).ready(function() {
                 printSentence("result", "Hello, CodeToInvent!");
             });
             function printSentence(id, sentence) {
